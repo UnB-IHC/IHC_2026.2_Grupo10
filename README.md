@@ -32,7 +32,7 @@ Evoluindo os guias construídos em semestres anteriores da disciplina (como *Ver
 | :--- | :--- | :--- |
 | **Relatório de Auditoria de Acessibilidade e Usabilidade** | Inspeção técnica completa do LinkedIn Web e Mobile segundo os 69 critérios do PrismaIHC, WCAG 2.2, ABNT NBR 17225:2025 e Heurísticas de Nielsen. | [Arquivo no Repositório (PDF)](docs/relatorios/Relatorio_Auditoria_Acessibilidade_LinkedIn_Grupo10.pdf) • [Abrir no GitHub Pages](https://unb-ihc.github.io/IHC_2026.2_Grupo10/relatorios/Relatorio_Auditoria_Acessibilidade_LinkedIn_Grupo10.pdf) |
 | **Relatório de Teste de Usabilidade com Usuário** | Relatório técnico da sessão empírica com participante real (5 tarefas, métricas de eficácia/eficiência, matriz de severidade e problemas encontrados). | [Arquivo no Repositório (PDF)](docs/relatorios/Relatorio_Teste_Usabilidade_LinkedIn_Grupo10.pdf) • [Abrir no GitHub Pages](https://unb-ihc.github.io/IHC_2026.2_Grupo10/relatorios/Relatorio_Teste_Usabilidade_LinkedIn_Grupo10.pdf) |
-| **Protótipo Funcional de Correção (PR-01)** | Protótipo interativo HTML/CSS/JS que corrige a supressão do filtro de modalidade (*Presencial / Remoto / Híbrido*) na busca conversacional de vagas do LinkedIn e preserva o rótulo do ícone *Vagas*. | [Código-Fonte HTML](prototipo_filtro_vagas.html) • [Testar Online no GitHub Pages](https://unb-ihc.github.io/IHC_2026.2_Grupo10/prototipo_filtro_vagas.html) |
+| **Protótipo Funcional de Correção (PR-01)** | Protótipo interativo HTML/CSS/JS que corrige a supressão do filtro de modalidade (*Presencial / Remoto / Híbrido*) na busca conversacional de vagas do LinkedIn e preserva o rótulo do ícone *Vagas*. | [Código-Fonte HTML](docs/prototipo_filtro_vagas.html) • [Testar Online no GitHub Pages](https://unb-ihc.github.io/IHC_2026.2_Grupo10/prototipo_filtro_vagas.html) |
 
 ---
 
@@ -40,7 +40,7 @@ Evoluindo os guias construídos em semestres anteriores da disciplina (como *Ver
 
 | Aba Principal | Páginas e Escopo |
 | :--- | :--- |
-| **Início** | Painel Geral com gráficos reativos (69 critérios), exportação global de relatório `.md`, links para relatórios e evolução normativa do PrismaIHC. |
+| **Início** | Painel Geral com gráficos reativos (69 critérios), exportação global de relatório em PDF, links para relatórios e evolução normativa do PrismaIHC. |
 | **Total X e Personas** | `UX, CX, EX e TX` • `Design Empático e Canvas` • `Personas Inclusivas` (11 perfis dos filtros) • `Personas Ecossistêmicas`. |
 | **Jornadas, Blueprint e Omnicanal** | `Fluxos de Navegação` (`FLX-01` a `05`) • `Omnicanalidade` (`OMN-01` a `05`) • `Palco vs. Bastidores` (`BPR-01` a `06`) • `Mapeamento As-Is para To-Be (Kalbach)`. |
 | **Cognição, IHC, UI e Figma** | `Acessibilidade Cognitiva e COGA` (`COG-01` a `11`) • `Heurísticas de Nielsen` (`H01` a `H10`) • `Design Visual de UI` (`UI-01` a `05`) • `Prototipação e Handoff no Figma`. |
@@ -54,7 +54,7 @@ Evoluindo os guias construídos em semestres anteriores da disciplina (como *Ver
 - **Painel Geral com Cálculo Proporcional (`N/A`):** Progresso global e por eixo calculado automaticamente no navegador (`localStorage`). Critérios marcados como **`N/A`** (ex.: sites sem vídeo ou sem área logada) saem do denominador para não distorcer o índice de conformidade.
 - **4 Filtros em Dropdown Unificados:** Seletores suspensos padronizados em todos os checklists para cruzar **Persona (11 perfis)**, **Norma / Base (10 referenciais)**, **Ferramenta (11 métodos/extensões)** e **Status**, com opção de reexibir itens ocultos na própria seção.
 - **Critérios em Acordeão Expansíveis pelo Título:** Interface limpa de baixa carga visual: cada item exibe código, pergunta e botões `✓` / `✕` / `N/A`, revelando o passo a passo de inspeção, tags e fontes bibliográficas ao clicar no título.
-- **Severidade de Nielsen (0 a 4) e Exportação de Laudo (`.md`):** Todos os 8 checklists contam com a tabela de referência rápida da Escala de Severidade de Nielsen (0 a 4). Ao reprovar um critério (`✕`), abre-se a classificação de severidade e o campo de local/evidência para gerar automaticamente o relatório técnico fundamentado em Markdown.
+- **Severidade de Nielsen (0 a 4) e Exportação de Laudo (PDF):** Todos os 8 checklists contam com a tabela de referência rápida da Escala de Severidade de Nielsen (0 a 4). Ao reprovar um critério (`✕`), abre-se a classificação de severidade e o campo de local/evidência para gerar automaticamente o relatório técnico fundamentado em PDF.
 
 ---
 

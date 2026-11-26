@@ -14,3 +14,10 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# Entregas locais e documentos Office temporários/binários de trabalho
+entregas_locais/
+~$*.docx
+~$*.pptx
+*.docx
+*.pptx
